@@ -1,0 +1,20 @@
+{
+  "total_orders": 1000,
+  "buy_orders": 494,
+  "sell_orders": 506,
+  "market_orders": 40,
+  "limit_orders": 960,
+  "time_span_minutes": 60.055646716666665,
+  "orders_per_minute": 16.651223567999303,
+  "price_range": {
+    "min": 90.47,
+    "max": 112.91,
+    "mean": 100.68644791666665
+  },
+  "quantity_stats": {
+    "min": "1",
+    "max": "906",
+    "mean": 17.166,
+    "median": 6.0
+  }
+}

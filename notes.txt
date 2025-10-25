@@ -1,0 +1,24 @@
+ How to Run Everything:
+
+1. Main Program:
+    .\orderbook.exe
+
+2. Generate Data:
+    python visualization/generate_orders.py --scenario normal --num-orders 1000
+
+3. Create Visualizations:
+    python visualization/visualize_orderbook.py --visualize
+
+4. Run Tests:
+    .\test_orderbook.exe
+
+
+Interactive Commands:
+
+    > add BUY LIMIT 100.50 100    # Add limit buy order
+    > add SELL LIMIT 100.25 50   # Add limit sell order  
+    > book                       # Show order book
+    > simulate 1000              # Run performance test
+    > trades                     # Show recent trades
+    > stats                      # Show statistics
+    > quit                       # Exit
